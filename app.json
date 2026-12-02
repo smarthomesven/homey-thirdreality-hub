@@ -198,6 +198,111 @@
         }
       ],
       "id": "presence-sensor-r3"
+    },
+    {
+      "name": {
+        "en": "Smart Button"
+      },
+      "class": "remote",
+      "capabilities": [
+        "alarm_battery"
+      ],
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "cloud"
+      ],
+      "images": {
+        "small": "/drivers/smart-button/assets/images/small.png",
+        "large": "/drivers/smart-button/assets/images/large.png",
+        "xlarge": "/drivers/smart-button/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login"
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          },
+          "options": {
+            "singular": false
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "login"
+        }
+      ],
+      "id": "smart-button"
     }
-  ]
+  ],
+  "flow": {
+    "triggers": [
+      {
+        "id": "single_press",
+        "title": {
+          "en": "Pressed",
+          "nl": "Ingedrukt"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=smart-button"
+          }
+        ]
+      },
+      {
+        "id": "double_press",
+        "title": {
+          "en": "Double pressed",
+          "nl": "Tweemaal ingedrukt"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=smart-button"
+          }
+        ]
+      },
+      {
+        "id": "long_press",
+        "title": {
+          "en": "Held",
+          "nl": "Lang ingedrukt"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=smart-button"
+          }
+        ]
+      },
+      {
+        "id": "released",
+        "title": {
+          "en": "Released",
+          "nl": "Losgelaten"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=smart-button"
+          }
+        ]
+      }
+    ]
+  }
 }

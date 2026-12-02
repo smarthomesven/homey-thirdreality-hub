@@ -1,0 +1,32 @@
+{
+    "triggers": [
+        {
+            "id": "single_press",
+            "title": {
+                "en": "Pressed",
+                "nl": "Ingedrukt"
+            }
+        },
+        {
+            "id": "double_press",
+            "title": {
+                "en": "Double pressed",
+                "nl": "Tweemaal ingedrukt"
+            }
+        },
+        {
+            "id": "long_press",
+            "title": {
+                "en": "Held",
+                "nl": "Lang ingedrukt"
+            }
+        },
+        {
+            "id": "released",
+            "title": {
+                "en": "Released",
+                "nl": "Losgelaten"
+            }
+        }
+    ]
+}
