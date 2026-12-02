@@ -213,6 +213,12 @@
       "connectivity": [
         "cloud"
       ],
+      "energy": {
+        "batteries": [
+          "AAA",
+          "AAA"
+        ]
+      },
       "images": {
         "small": "/drivers/smart-button/assets/images/small.png",
         "large": "/drivers/smart-button/assets/images/large.png",
