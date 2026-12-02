@@ -85,5 +85,8 @@
   },
   "1.2.7": {
     "en": "Update dependencies"
+  },
+  "1.3.0": {
+    "en": "Added smart button"
   }
 }
