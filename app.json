@@ -55,6 +55,58 @@
   "drivers": [
     {
       "name": {
+        "en": "Door Sensor"
+      },
+      "class": "sensor",
+      "capabilities": [
+        "alarm_contact",
+        "alarm_battery"
+      ],
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "cloud"
+      ],
+      "energy": {
+        "batteries": [
+          "AAA",
+          "AAA"
+        ]
+      },
+      "images": {
+        "small": "/drivers/door-sensor/assets/images/small.png",
+        "large": "/drivers/door-sensor/assets/images/large.png",
+        "xlarge": "/drivers/door-sensor/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login"
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          },
+          "options": {
+            "singular": false
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "login"
+        }
+      ],
+      "id": "door-sensor"
+    },
+    {
+      "name": {
         "en": "Hub"
       },
       "class": "bridge",
